@@ -1,0 +1,1 @@
+print ('My mum always says, "Life is like a virgina, half bitter yet half sweet."')
